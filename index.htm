@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="src/output.css"/>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"/>
+    <title>Feane</title>
+</head>
+<body>
+    <header class=" text-white">
+        <div class="mobil text-3xl font-bold px-3 py-7 flex justify-between lg:hidden">
+        <div class="logo font-ds"><p>Feane</p></div>
+        <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="desktop py-7 lg:flex items-center justify-around xl:flex hidden">
+            <div class="logo font-ds text-3xl font-bold"><p>Feane</p></div>
+            <ul class="uppercase flex gap-10 text-center items-center">
+                <li><a href="" class="hover:text-orange-400">Home</a></li>
+                <li><a href="">Menu</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Book table</a></li>
+            </ul>
+            <div class="shop flex justify-between gap-5 text-center items-center">
+                <div class="icons flex justify-between gap-5">
+                    <i class="fa-solid fa-user"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <a href="" class="bg-or rounded-3xl px-8 py-2 text-base">Order Online</a>
+            </div>
+        </div>
+        <div class="lg:px-15 md:px-30">
+            <div class="relative w-full min-h-[600px] overflow-hidden
+                [&:has(#slide1:checked)_.slide1]:flex
+                [&:has(#slide2:checked)_.slide2]:flex
+                [&:has(#slide3:checked)_.slide3]:flex
+                [&:has(#slide1:checked)_label[for=slide1]]:bg-amber-400
+                [&:has(#slide2:checked)_label[for=slide2]]:bg-amber-400
+                [&:has(#slide3:checked)_label[for=slide3]]:bg-amber-400
+                [&:has(#slide1:checked)_label[for=slide1]]:w-6
+                [&:has(#slide2:checked)_label[for=slide2]]:w-6
+                [&:has(#slide3:checked)_label[for=slide3]]:w-6
+                [&:has(#slide1:checked)_label[for=slide1]]:h-6
+                [&:has(#slide2:checked)_label[for=slide2]]:h-6
+                [&:has(#slide3:checked)_label[for=slide3]]:h-6">
+                <!-- Radio buttons -->
+                <input type="radio" name="slider" id="slide1" class="sr-only" checked>
+                <input type="radio" name="slider" id="slide2" class="sr-only">
+                <input type="radio" name="slider" id="slide3" class="sr-only">
+
+                <!-- Slide 1 -->
+                <div class="slide1 hidden flex-col md:flex-row items-center min-h-[600px] px-6 md:px-10 pt-10 pb-24">
+
+                    <div class="w-full md:w-4/5 relative z-10">
+                        <h1 class="font-ds text-5xl md:text-5xl text-white mb-6">
+                            Fast Food Restaurant
+                        </h1>
+
+                        <p class="text-white text-base md:text-base leading-relaxed mb-8 max-w-3xl">
+                            Doloremque, itaque aperiam facilis rerum, commodi,
+                            temporibus sapiente ad mollitia laborum quam quisquam
+                            esse error unde. Tempora ex doloremque, labore,
+                            sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.
+                        </p>
+
+                        <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-lg px-11 py-2 rounded-full transition">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide2 hidden flex-col md:flex-row items-center min-h-[600px] px-6 md:px-10 pt-10 pb-24">
+
+                    <div class="w-full md:w-4/5 relative z-10">
+                        <h1 class="font-ds text-5xl md:text-5xl text-white mb-6">
+                            Delicious Pizza
+                        </h1>
+
+                        <p class="text-white text-base md:text-base leading-relaxed mb-8 max-w-3xl">
+                            Enjoy our delicious food prepared with fresh ingredients
+                            and love. Discover amazing tastes and unforgettable meals.
+                        </p>
+
+                        <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-lg px-11 py-2 rounded-full transition">
+                            Order Now
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide3 hidden flex-col md:flex-row items-center min-h-[600px] px-6 md:px-10 pt-10 pb-24">
+
+                    <div class="w-full md:w-4/5 relative z-10">
+                        <h1 class="font-ds text-5xl md:text-5xl text-white mb-6">
+                            Tasty Burgers
+                        </h1>
+
+                        <p class="text-white text-base md:text-base leading-relaxed mb-8 max-w-3xl">
+                            Taste our special menu and enjoy every moment with
+                            our freshly prepared food and delicious recipes.
+                        </p>
+
+                        <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-base px-14 py-4 rounded-full transition">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slider dots -->
+                <div class="absolute bottom-8 left-6 md:left-10 flex items-center gap-2 pb-">
+
+                    <label for="slide1" class="w-3 h-3 rounded-full bg-white cursor-pointer transition-all"></label>
+
+                    <label for="slide2" class="w-3 h-3 rounded-full bg-white cursor-pointer transition-all"></label>
+
+                    <label for="slide3" class="w-3 h-3 rounded-full bg-white cursor-pointer transition-all"></label>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="whitebg">
+            <div class="cards">
+                <div class="card1 px-5 py-3 rounded-xl">
+                    <img src="img/o1.jpg" alt="" class="pic"/>
+                    <div class=" info">
+                            <h3 class="font-ds text-2xl md:text-3xl text-white">
+                                Tasty Thursdays
+                            </h3>
+                            <p class="text-white font-ds text-5xl md:text-4xl leading-relaxed max-w-3xl">
+                                20% <span class="text-2xl">off</span>
+                            </p>
+                            <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-base px-10 py-2 rounded-full transition">
+                                Order Now
+                            </a>
+                    </div>
+                </div>
+                <div class="card1 px-5 py-3 rounded-xl">
+                    <img src="img/o2.jpg" alt="" class="pic"/>
+                        <div class=" info">
+                            <h3 class="font-ds text-2xl md:text-3xl text-white">
+                                Pizza Days
+                            </h3>
+                            <p class="text-white font-ds text-5xl md:text-4xl leading-relaxed max-w-3xl">
+                                15% <span class="text-2xl">off</span>
+                            </p>
+                            <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-base px-10 py-2 rounded-full transition">
+                                Order Now
+                            </a>
+                        </div>
+                </div>
+            </div>
+
+            <div class="menu text-center">
+                <h2 class="font-ds text-4xl py-10">Our Menu</h2>
+                <ul class="d-flex flex text-lg gap-x-14 gap-y-4 justify-center flex-wrap">
+                    <li>All</li>
+                    <li>Burger</li>
+                    <li>Pizza</li>
+                    <li>Pasta</li>
+                    <li>Fries</li>
+                </ul>
+                <div class="food my-15 ">
+                    <div class="container d-flex flex-wrap m-auto">                    
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-80 mx-auto rounded-xl pb-3 overflow-hidden  bg-dark text-white">
+                            <!-- Image -->
+                            <div class="w-full rounded-bl-4xl h-48 bg-contain flex items-center justify-center">
+                                <img src="https://preview.themewagon.com/feane/images/f1.png" alt="Food" class="w-full h-full object-contain p-5">
+                            </div>
+                            <!-- Content -->
+                            <div class="p-3 flex flex-col text-left px-5">
+                                <h3 class="text-xl font-bold">
+                                    Pizza
+                                </h3>
+                                <p class="text-xs mt-2">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam porro odio, omnis cupiditate est atque magni ex. Repudiandae quam reiciendis quasi, illo culpa esse facere.
+                                </p>
+                                <div class="flex justify-between items-center mt-4">
+                                    <span class="text-base">$20</span>
+                                    <button class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-cart-shopping text-[16px]"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-lg px-11 py-2 rounded-full transition my-10">Order Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="dark bg-dark text-white py-20 px-10 d-flex items-center justify-center">
+            <div>
+                <h2 class="font-ds text-5xl font-bold pb-5">We are Feane</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi libero ipsum, earum in incidunt rem doloribus non necessitatibus eaque laboriosam ea, labore quo? Iure labore molestiae repellendus dolorem unde, nulla, quis voluptates maiores nostrum vitae ex ipsa voluptate vel voluptatem debitis at nisi quasi assumenda, eos rerum magnam. Veritatis, obcaecati.</p>
+                <a href="" class="inline-block bg-amber-400 hover:bg-amber-500 text-white text-lg px-11 py-2 rounded-full transition my-5">Read More</a>
+            </div>
+            <div id="img" >
+                <img src="img/darkbg.png" alt="burger" class="mt-5"/>
+            </div>
+        </div>
+
+        <div class="bookatable">
+            <h3 class="text-4xl md:text-5xl pt-20 font-ds pl-7">Book A Table</h3>
+            <div class="book">
+                <div class="forma">
+                    <form class="mx-auto p-6 rounded-xl flex flex-col gap-4">
+                        <input type="text" placeholder="Your Name"
+                            class="border border-gray-300 rounded-lg p-3 outline-none placeholder:text-black">
+                        <input type="tel" placeholder="Phone Number"
+                            class="border border-gray-300 rounded-lg p-3 outline-none placeholder:text-black">
+                        <input type="email" placeholder="Your Email"
+                            class="border border-gray-300 rounded-lg p-3 outline-none placeholder:text-black">
+                        <select class="border border-gray-300 rounded-lg p-3 outline-none">
+                            <option value="" disabled selected>How many persons?</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                        </select>
+                        <input type="date" class="w-full border border-gray-300 rounded-lg p-3 outline-none">
+                        <a href="" class="bg-amber-400 hover:bg-amber-500 text-white text-lg px-11 py-2 rounded-full my-5 uppercase w-50">Book now</a>
+                    </form>
+                </div>
+                <div class="iframe mb-20">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d6048.642592118322!2d-74.00768!3d40.710943!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sus!4v1796253222188!5m2!1sru!2sus" class="rounded-xl mx-auto" width="89%" height="350" style="border:1px solid black;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="costumers">    
+            <section class="w-full py-16 px-4 overflow-hidden">
+                <h2 class="font-ds text-4xl text-center mb-14">
+                    What Says Our Customers
+                </h2>
+                <div class="overflow-hidden">
+                    <div class="flex overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar">
+                        <!-- Card 1 -->
+                        <div id="review1" class="testimonial-card shrink-0 px-3 snap-start">
+                            <div class="bg-gray-800 text-white text-left p-8 rounded-md">
+                                <p class="text-base leading-7 mb-5">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua. Ut enim ad minim veniam.
+                                </p>
+                                <h3 class="text-2xl font-semibold">Mike Hamell</h3>
+                                <p class="text-lg">magna aliqua</p>
+                            </div>
+                            <div class="customer-img relative mt-6 w-36 h-36 border-6 border-yellow-400 rounded-full">
+                                <img src="https://i.pravatar.cc/150?img=12"
+                                    alt="Customer"
+                                    class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div id="review2" class="testimonial-card shrink-0 px-3 snap-start">
+                            <div class="bg-gray-800 text-white text-left p-8 rounded-md">
+                                <p class="text-base leading-7 mb-5">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua. Ut enim ad minim veniam.
+                                </p>
+
+                                <h3 class="text-2xl font-semibold">Moana Michell</h3>
+                                <p class="text-lg">magna aliqua</p>
+                            </div>
+
+                            <div class="customer-img relative mt-6 w-36 h-36 border-6 border-yellow-400 rounded-full">
+                                <img src="https://i.pravatar.cc/150?img=47"
+                                    alt="Customer"
+                                    class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div id="review3" class="testimonial-card shrink-0 px-3 snap-start">
+                            <div class="bg-gray-800 text-white text-left p-8 rounded-md">
+                                <p class="text-base leading-7 mb-5">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua. Ut enim ad minim veniam.
+                                </p>
+                                <h3 class="text-2xl font-semibold">John Smith</h3>
+                                <p class="text-lg">magna aliqua</p>
+                            </div>
+                            <div class="customer-img relative mt-6 w-36 h-36 border-6 border-yellow-400 rounded-full">
+                                <img src="https://i.pravatar.cc/150?img=11"
+                                    alt="Customer"
+                                    class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div id="review4" class="testimonial-card shrink-0 px-3 snap-start">
+
+                            <div class="bg-gray-800 text-white text-left p-8 rounded-md">
+                                <p class="text-base leading-7 mb-5">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua. Ut enim ad minim veniam.
+                                </p>
+
+                                <h3 class="text-2xl font-semibold">Anna Wilson</h3>
+                                <p class="text-lg">magna aliqua</p>
+                            </div>
+
+                            <div class="customer-img relative mt-6 w-36 h-36 border-6 border-yellow-400 rounded-full">
+                                <img src="https://i.pravatar.cc/150?img=44"
+                                    alt="Customer"
+                                    class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slider buttons -->
+                <div class="flex justify-center gap-3 mt-16">
+                    <a href="#review1"
+                    class="w-14 h-14 rounded-full bg-yellow-400 text-white flex items-center justify-center text-xl">
+                        &#10094;
+                    </a>
+
+                    <a href="#review2"
+                    class="w-14 h-14 rounded-full bg-yellow-400 text-white flex items-center justify-center text-xl">
+                        &#10095;
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="bg-[#222831] text-white text-center px-5 py-12">
+        <div class="flex flex-col items-center gap-12 md:flex-row md:items-start md:justify-between md:gap-6">
+            <div class="contact w-full md:w-1/3">
+                <h3 class="font-ds text-3xl mb-7">Contact Us</h3>
+                <div class="flex flex-col gap-4 text-lg">
+                    <p><i class="fa-solid fa-location-dot mr-2"></i> Location</p>
+                    <p><i class="fa-solid fa-phone mr-2"></i> Call +01 1234567890</p>
+                    <p><i class="fa-solid fa-envelope mr-2"></i> demo@gmail.com</p>
+                </div>
+            </div>
+            <div class=" feane w-full md:w-1/3">
+                <h2 class="font-ds text-4xl mb-5">Feane</h2>
+                <p class="text-lg leading-8 mb-6">
+                    Necessary, making this the first true generator on the Internet.
+                    It uses a dictionary of over 200 Latin words, combined with
+                </p>
+                <div class="flex justify-center gap-2">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#222831]">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#222831]">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#222831]">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#222831]">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#222831]">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+                </div>
+            </div>
+            <div class=" hours w-full md:w-1/3">
+                <h3 class="font-ds text-3xl mb-7">Opening Hours</h3>
+                <p class="text-lg mb-6">Everyday</p>
+                <p class="text-lg">10.00 Am -10.00 Pm</p>
+            </div>
+        </div>
+        <div class="mt-20 text-lg">
+            <p class="mb-8">© 2026 All Rights Reserved By Free Html Templates</p>
+            <p>© Distributed By ThemeWagon</p>
+        </div>
+    </footer>
+</body>
+</html>
